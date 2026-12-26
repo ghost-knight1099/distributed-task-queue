@@ -1,0 +1,12 @@
+.tools/
+target/
+.env
+.idea/
+*.log
+__pycache__/
+docs/results/
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
